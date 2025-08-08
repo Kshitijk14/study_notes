@@ -117,7 +117,7 @@ K. Core NLP with RNNS & Transformer (character shit understanding)
 
 L. Embeddings + Vector DBs 
 
-if want basic understanding → just read about 
+→ if want basic understanding → just read about 
 
 - bag-of-words,
 - TF-IDF &
